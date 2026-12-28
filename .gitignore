@@ -1,0 +1,4 @@
+node_modules
+dist
+*.local
+*.tar.gz
